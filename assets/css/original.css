@@ -1079,24 +1079,23 @@ button[data-like-key][aria-pressed="true"]{background:#fff1f2!important;color:#d
 
 .festival-library-pin{width:46px;height:46px;min-width:46px;padding:0;border:2px solid #a7d8be;border-radius:50%;background:#fff;color:#1e293b;overflow:visible;display:flex;align-items:center;justify-content:center}.festival-pin-face{display:block;width:42px;height:42px;overflow:hidden;border-radius:50%}.festival-pin-face svg{display:block;width:42px;height:42px}.festival-pin-count{position:absolute;bottom:-5px;right:-5px;min-width:20px;height:20px;padding:0 4px;border-radius:12px;background:#168957;color:white;border:2px solid white;font-size:11px;line-height:16px;font-weight:900}.festival-venue-pin{border-color:#f59e0b;background:#fffbeb}.festival-venue-pin .festival-pin-count{background:#f59e0b;color:#1e293b}.festival-pin-empty .festival-pin-face{opacity:.55}@media(max-width:480px){.festival-library-pin{width:36px;height:36px;min-width:36px}.festival-pin-face,.festival-pin-face svg{width:32px;height:32px}.festival-pin-count{font-size:10px;min-width:18px;height:18px;line-height:14px}}
 /* 2027 달력 속 내 책 (js/calendar.js) */
-.btn-action-calendar{background:#F8F26A;color:#12171E;border:2px solid #1E293B}
-#calendar-picks{background:#F9F7E9;border:2.5px solid #1E293B;border-radius:20px;padding:1.1rem;margin-bottom:1.2rem;box-shadow:var(--retro-shadow-sm)}
-.cal-kicker{display:inline-block;font-size:.72rem;font-weight:900;color:#12171E;background:#F8F26A;border:1.5px solid #1E293B;padding:2px 9px;border-radius:100px}
-.cal-heading{font-size:1.12rem;font-weight:900;margin:6px 0 2px}
-.cal-sub{font-size:.76rem;color:#64748B;margin:0 0 .8rem;line-height:1.5}
-.cal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.cal-book{background:#fff;border:2px solid #1E293B;border-radius:16px;padding:.9rem;display:flex;flex-direction:column;gap:.6rem;border-top:8px solid var(--cal-color)}
-.cal-book-head{display:flex;gap:.8rem;align-items:flex-start}
-.cal-cover{width:78px;aspect-ratio:2/3;object-fit:cover;border:1.5px solid #1E293B;border-radius:6px;flex:none;background:#eee}
-.cal-badges{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:4px}
-.cal-month{font-size:.68rem;font-weight:900;background:var(--cal-color,#F8F26A);border:1.5px solid #1E293B;border-radius:100px;padding:1px 8px;color:#12171E}
-.cal-now{font-size:.68rem;font-weight:900;background:#12171E;color:#fff;border-radius:100px;padding:2px 8px}
-.cal-title{font-size:.98rem;font-weight:900;line-height:1.35;margin:0}
-.cal-author{font-size:.74rem;color:#475569;margin:3px 0 0}
-.cal-theme{font-size:.72rem;color:#64748B;margin:3px 0 0}
-.cal-quote{margin:0;background:#FAF8F5;border-radius:10px;padding:.6rem .7rem}
-.cal-quote blockquote{margin:0;font-size:.8rem;font-weight:800;line-height:1.55;color:#1E293B}
-.cal-quote figcaption{font-size:.68rem;color:#64748B;margin-top:4px}
-.cal-talk{margin-top:auto;text-align:center;font-size:.8rem;font-weight:900;color:#12171E;background:#F8F26A;border:2px solid #1E293B;border-radius:12px;padding:.55rem;text-decoration:none;box-shadow:2px 2px 0 #1E293B}
-.intro-calendar-book{margin:8px 0 0;font-size:.8rem;font-weight:800;color:#334155}
-.intro-calendar-book .cal-month{margin-right:4px}
+#calendar-picks{background:#F9F7E9;border:2.5px solid #1E293B;border-radius:20px;padding:1rem 1.1rem;margin-bottom:1.2rem;box-shadow:var(--retro-shadow-sm)}
+.cal-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:.75rem}
+.cal-kicker{font-size:.7rem;font-weight:900;color:#12171E;background:#F8F26A;border:1.5px solid #1E293B;padding:2px 9px;border-radius:100px}
+.cal-heading{font-size:1.08rem;font-weight:900;margin:0}
+.cal-count{font-size:.74rem;font-weight:800;color:#64748B}
+.cal-grid{display:flex;flex-direction:column;gap:10px}
+.cal-book{display:grid;grid-template-columns:72px minmax(150px,1fr) minmax(0,1.6fr) auto;align-items:center;gap:16px;background:#fff;border:2px solid #1E293B;border-left:10px solid var(--cal-color);border-radius:14px;padding:.8rem 1rem}
+.cal-cover{width:72px;aspect-ratio:2/3;object-fit:cover;border:1.5px solid #1E293B;border-radius:6px;background:#eee}
+.cal-badges{display:flex;gap:5px;margin-bottom:4px}
+.cal-month{font-size:.66rem;font-weight:900;background:var(--cal-color,#F8F26A);border:1.5px solid #1E293B;border-radius:100px;padding:1px 8px;color:#12171E;white-space:nowrap}
+.cal-now{font-size:.66rem;font-weight:900;background:#12171E;color:#fff;border-radius:100px;padding:2px 8px;white-space:nowrap}
+.cal-title{font-size:.98rem;font-weight:900;line-height:1.3;margin:0;word-break:keep-all}
+.cal-author{font-size:.72rem;color:#475569;margin:3px 0 0;word-break:keep-all}
+.cal-theme{font-size:.7rem;color:#94A3B8;margin:2px 0 0}
+.cal-quotes{display:flex;flex-direction:column;gap:6px}
+.cal-quote{margin:0;background:#FAF8F5;border-radius:10px;padding:.55rem .75rem}
+.cal-quote blockquote{margin:0;font-size:.8rem;font-weight:800;line-height:1.5;color:#1E293B;word-break:keep-all}
+.cal-quote figcaption{font-size:.66rem;color:#64748B;margin-top:3px}
+.cal-talk{white-space:nowrap;font-size:.78rem;font-weight:900;color:#12171E;background:#F8F26A;border:2px solid #1E293B;border-radius:12px;padding:.55rem .8rem;text-decoration:none;box-shadow:2px 2px 0 #1E293B}
+@media (max-width:700px){.cal-book{grid-template-columns:64px 1fr;gap:10px 12px;align-items:start}.cal-cover{width:64px}.cal-quotes,.cal-talk{grid-column:1/-1}.cal-talk{text-align:center}}

@@ -257,14 +257,14 @@ function coverImg(b) {
 }
 function card(b, now) {
   const c = el('article', 'cal-book'); c.style.setProperty('--cal-color', b.color);
-  const head = el('div', 'cal-book-head'); head.append(coverImg(b));
   const info = el('div', 'cal-book-info');
   const badges = el('div', 'cal-badges'); badges.append(el('span', 'cal-month', `${b.month}월의 책`));
   if (now && now.month === b.month) badges.append(el('span', 'cal-now', now.upcoming ? '곧 시작' : '이번 달'));
-  info.append(badges, el('h4', 'cal-title', b.title), el('p', 'cal-author', b.author), el('p', 'cal-theme', '이달의 독서 테마 · ' + b.theme));
-  head.append(info); c.append(head);
-  for (const q of b.quotes) { const f = el('figure', 'cal-quote'); f.append(el('blockquote', null, '“' + q.text + '”'), el('figcaption', null, '— ' + q.by)); c.append(f); }
-  const a = el('a', 'cal-talk', '💬 이 책에 한마디 남기기'); a.href = b.form; a.target = '_blank'; a.rel = 'noopener'; c.append(a);
+  info.append(badges, el('h4', 'cal-title', b.title), el('p', 'cal-author', b.author), el('p', 'cal-theme', b.theme));
+  const quotes = el('div', 'cal-quotes');
+  for (const q of b.quotes) { const f = el('figure', 'cal-quote'); f.append(el('blockquote', null, '“' + q.text + '”'), el('figcaption', null, '— ' + q.by)); quotes.append(f); }
+  const a = el('a', 'cal-talk', '💬 한마디 남기기'); a.href = b.form; a.target = '_blank'; a.rel = 'noopener';
+  c.append(coverImg(b), info, quotes, a);
   return c;
 }
 function renderForType(type) {
@@ -273,21 +273,8 @@ function renderForType(type) {
   if (!sec) { sec = el('section'); sec.id = 'calendar-picks'; pane.prepend(sec); }
   sec.replaceChildren();
   const list = booksForType(type), now = calendarMonth();
-  sec.append(el('span', 'cal-kicker', '📅 2027 YBTI 나만의 책장 달력'), el('h3', 'cal-heading', `달력 속 ${type} 유형의 책 ${list.length}권`),
-    el('p', 'cal-sub', '용산구시설관리공단 달력의 YBTI BOOK PICK에서 내 유형에게 고른 책이에요. 공단 직원의 추천 한마디와 함께 만나 보세요.'));
-  const grid = el('div', 'cal-grid'); list.forEach(b => grid.append(card(b, now))); sec.append(grid);
+  const head = el('div', 'cal-head'); head.append(el('span', 'cal-kicker', '📅 2027 달력'), el('h3', 'cal-heading', '달력 속 내 책'), el('span', 'cal-count', `${type} 유형 PICK ${list.length}권`));
+  const grid = el('div', 'cal-grid'); list.forEach(b => grid.append(card(b, now)));
+  sec.append(head, grid);
 }
-function addQuickButton() {
-  const bar = document.querySelector('#result-view > div'); if (!bar || document.getElementById('btn-calendar-picks')) return;
-  const btn = el('button', 'btn-game-action btn-action-calendar', '📅 달력 속 내 책 보기'); btn.id = 'btn-calendar-picks'; btn.type = 'button';
-  btn.onclick = () => { window.switchResultTab(5); document.getElementById('calendar-picks')?.scrollIntoView({behavior: 'smooth', block: 'start'}); };
-  bar.prepend(btn);
-}
-function introLine() {
-  const now = calendarMonth(), t = document.getElementById('intro-title'); if (!now || !t || document.getElementById('intro-calendar-book')) return;
-  const b = CALENDAR_BOOKS[now.month - 1], p = el('p', 'intro-calendar-book'); p.id = 'intro-calendar-book';
-  p.append(el('span', 'cal-month', now.upcoming ? '1월의 책 미리보기' : `${b.month}월의 달력 책`), document.createTextNode(' ' + b.title));
-  t.after(p);
-}
-introLine(); addQuickButton();
 window.addEventListener('ybti:result', e => { try { renderForType(e.detail.type); } catch (err) { console.warn('달력 추천 표시 실패', err); } });
