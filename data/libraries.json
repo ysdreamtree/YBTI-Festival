@@ -1,14 +1,5 @@
 [
   {
-    "id": "venue",
-    "name": "용산 장교숙소 5단지 · 책축제 행사장",
-    "address": "서울특별시 용산구 서빙고로 221",
-    "url": "https://yongsan.park.go.kr/front/lodging/lodging03.do",
-    "x": 55,
-    "y": 65,
-    "venue": true
-  },
-  {
     "id": "dream",
     "name": "용산꿈나무도서관",
     "address": "서울특별시 용산구 백범로 329 꿈나무종합타운 3층",

@@ -978,7 +978,7 @@
                           .sort((a, b) => b.count - a.count);
 
       document.getElementById('top3-ranking-box').innerHTML = total > 0 ? `
-        🏆 <strong>2026 용산구 책축제 성향 TOP 3</strong> : 
+        🏆 <strong>용산 독자 성향 TOP 3</strong> : 
         1위 [${sorted[0].code} ${sorted[0].alias}] · 
         2위 [${sorted[1].code} ${sorted[1].alias}] · 
         3위 [${sorted[2].code} ${sorted[2].alias}]
@@ -1070,7 +1070,7 @@
     /* =========================================================================
        📊 [2. 2026 용산구 책축제 독서취향 지도 & 구글시트 실시간 데이터]
        ========================================================================= */
-    const FESTIVAL_SOURCE = '2026 용산구 책축제';
+    const FESTIVAL_SOURCE = '2027 YBTI 나만의 책장 달력';
     const YBTI_PARTICIPANT_CACHE_KEY = 'YBTI_FESTIVAL_PARTICIPANT_CACHE_V1';
     const YBTI_PARTICIPANT_CACHE_TTL = 45 * 1000;
 
@@ -1265,7 +1265,7 @@
           if(PARTICIPANTS.some(p=>p?.entryId===payload.entryId)){ confirmed=true; break; }
         }
         if(typeof confetti==='function') confetti({particleCount:120,spread:80});
-        alert(confirmed ? '🎉 나의 YBTI가 2026 용산구 책축제 독서지도에 등록되었습니다! 🦖✨' : '📚 등록 요청을 전송했습니다. 네트워크 상황에 따라 독서지도 반영에 잠시 차이가 있을 수 있어요.');
+        alert(confirmed ? '🎉 나의 YBTI가 용산 독서취향 지도에 등록되었습니다! 🦖✨' : '📚 등록 요청을 전송했습니다. 네트워크 상황에 따라 독서지도 반영에 잠시 차이가 있을 수 있어요.');
         closeRegisterModal();
         document.getElementById('regForm').reset();
         switchResultTab(7);
@@ -1540,7 +1540,7 @@
       if(!wrap) return;
       const sameType=PARTICIPANTS.filter(p=>p && p.ybti===currentResultCode && String(p.bookname||'').trim());
       if(sameType.length===0){
-        wrap.innerHTML=`<div style="background:#FFFFFF;border:1.5px dashed #F59E0B;border-radius:13px;padding:0.85rem;text-align:center;font-size:0.77rem;color:#92400E;line-height:1.5;">아직 <strong>${currentResultCode} ${ybtiResults[currentResultCode]?.alias||''}</strong> 용산 독자의 추천책이 쌓이지 않았어요.<br>내 추천책을 등록하면 실제 책축제 독서 데이터가 됩니다! 📚</div>`;
+        wrap.innerHTML=`<div style="background:#FFFFFF;border:1.5px dashed #F59E0B;border-radius:13px;padding:0.85rem;text-align:center;font-size:0.77rem;color:#92400E;line-height:1.5;">아직 <strong>${currentResultCode} ${ybtiResults[currentResultCode]?.alias||''}</strong> 용산 독자의 추천책이 쌓이지 않았어요.<br>내 추천책을 등록하면 실제 용산 독서 데이터가 됩니다! 📚</div>`;
         return;
       }
       const grouped={};
@@ -2366,7 +2366,7 @@
       });
       const link = document.createElement('a');
       link.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
-      link.download = `2026_용산구_책축제_YBTI_등록통계.csv`;
+      link.download = `2027_YBTI_달력_등록통계.csv`;
       link.click();
     }
 

@@ -10,7 +10,7 @@ function run(fn){return async()=>{try{const value=await fn();status.textContent=
 function list(id,rows){$(id).replaceChildren(...rows.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));}
 async function refresh(){
  const hidden=(await getSetting('hiddenRecommendations'))?.value||[],s=aggregateEvents(await allEvents(),types,hidden);$('current-device').textContent='현재 기기: '+await deviceId();
- $('summary').textContent=`현장 검사 완료 ${s.completed}건 · 모바일 결과 조회 ${s.mobileViews}건 · 현재 좋아요 ${s.likes}건 · 공개 추천 ${s.recommendations.length}건 · QR 생성 ${s.qr}건 · 미전송 ${s.pending}건`;
+ $('summary').textContent=`검사 완료 ${s.completed}건 · 모바일 결과 조회 ${s.mobileViews}건 · 현재 좋아요 ${s.likes}건 · 공개 추천 ${s.recommendations.length}건 · QR 생성 ${s.qr}건 · 미전송 ${s.pending}건`;
  $('distribution').replaceChildren(...Object.entries(s.typeCounts).map(([code,count])=>{const p=document.createElement('p');p.textContent=`${code} ${types[code]?.alias||''} · ${count}건`;return p;}));
  $('library-stats').replaceChildren(...s.libraryStats.map(r=>{const p=document.createElement('p');p.textContent=`${r.name} · ${r.count}명 (${r.ratio}%) · 대표 ${r.topType}`;return p;}));
  list('popular',s.popular.slice(0,10).map(b=>`${b.bookname} · ${b.count}건 좋아요`));list('paths',s.paths.slice(0,10).map(p=>`${p.fromTitle||p.path} → ${p.toTitle||''} · ${p.count}회`));
