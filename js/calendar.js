@@ -22,7 +22,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F8F26A",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=1%EC%9B%94%20%C2%B7%20%EC%8B%9C%EB%8C%80%EC%98%88%EB%B3%B4%3A%20%EC%88%98%EA%B3%A0%EC%9D%B8%EB%A5%98%EC%9D%98%20%EC%8B%9C%EA%B0%84%20%28%EC%86%A1%EA%B8%B8%EC%98%81%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=1%EC%9B%94%20%C2%B7%20%EC%8B%9C%EB%8C%80%EC%98%88%EB%B3%B4%3A%20%EC%88%98%EA%B3%A0%EC%9D%B8%EB%A5%98%EC%9D%98%20%EC%8B%9C%EA%B0%84%20%28%EC%86%A1%EA%B8%B8%EC%98%81%29",
+  "who": "송길영"
  },
  {
   "month": 2,
@@ -41,7 +42,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#BDE7F6",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=2%EC%9B%94%20%C2%B7%20%EC%98%A4%EB%92%B7%EC%84%B8%EC%9D%B4%EC%95%84%20%28%ED%98%B8%EB%A9%94%EB%A1%9C%EC%8A%A4%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=2%EC%9B%94%20%C2%B7%20%EC%98%A4%EB%92%B7%EC%84%B8%EC%9D%B4%EC%95%84%20%28%ED%98%B8%EB%A9%94%EB%A1%9C%EC%8A%A4%29",
+  "who": "호메로스"
  },
  {
   "month": 3,
@@ -60,7 +62,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F7C1D3",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=3%EC%9B%94%20%C2%B7%20%EC%8B%9C%EA%B0%84%EC%9D%84%20%EC%B0%BE%EC%95%84%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4%20%28%EC%95%A0%EC%8A%90%EB%A6%AC%20%EC%9C%8C%EB%9F%B0%EC%8A%A4%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=3%EC%9B%94%20%C2%B7%20%EC%8B%9C%EA%B0%84%EC%9D%84%20%EC%B0%BE%EC%95%84%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4%20%28%EC%95%A0%EC%8A%90%EB%A6%AC%20%EC%9C%8C%EB%9F%B0%EC%8A%A4%29",
+  "who": "애슐리 윌런스"
  },
  {
   "month": 4,
@@ -79,7 +82,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#AEE1BC",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=4%EC%9B%94%20%C2%B7%20%EC%A7%80%EA%B5%AC%EB%8A%94%20%EA%B4%9C%EC%B0%AE%EC%95%84%2C%20%EC%9A%B0%EB%A6%AC%EA%B0%80%20%EB%AC%B8%EC%A0%9C%EC%A7%80%20%28%EA%B3%BD%EC%9E%AC%EC%8B%9D%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=4%EC%9B%94%20%C2%B7%20%EC%A7%80%EA%B5%AC%EB%8A%94%20%EA%B4%9C%EC%B0%AE%EC%95%84%2C%20%EC%9A%B0%EB%A6%AC%EA%B0%80%20%EB%AC%B8%EC%A0%9C%EC%A7%80%20%28%EA%B3%BD%EC%9E%AC%EC%8B%9D%29",
+  "who": "곽재식"
  },
  {
   "month": 5,
@@ -98,7 +102,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#DDD1EC",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=5%EC%9B%94%20%C2%B7%20%EB%A7%88%EC%9D%8C%EC%9D%80%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94%EA%B0%80%20%28%ED%8F%B4%EC%BB%A4%20%ED%82%A4%EC%B8%A0%C2%B7%EB%A7%88%EB%88%84%EC%97%98%20%ED%88%AC%EC%89%AC%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=5%EC%9B%94%20%C2%B7%20%EB%A7%88%EC%9D%8C%EC%9D%80%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94%EA%B0%80%20%28%ED%8F%B4%EC%BB%A4%20%ED%82%A4%EC%B8%A0%C2%B7%EB%A7%88%EB%88%84%EC%97%98%20%ED%88%AC%EC%89%AC%29",
+  "who": "폴커 키츠·마누엘 투쉬"
  },
  {
   "month": 6,
@@ -117,7 +122,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F9D29A",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=6%EC%9B%94%20%C2%B7%20%EB%A7%90%EC%9D%B4%20%ED%86%B5%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%87%8C%20%28%EA%B0%80%ED%86%A0%20%EB%8F%84%EC%8B%9C%EB%85%B8%EB%A6%AC%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=6%EC%9B%94%20%C2%B7%20%EB%A7%90%EC%9D%B4%20%ED%86%B5%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%82%AC%EB%9E%8C%EC%9D%98%20%EB%87%8C%20%28%EA%B0%80%ED%86%A0%20%EB%8F%84%EC%8B%9C%EB%85%B8%EB%A6%AC%29",
+  "who": "가토 도시노리"
  },
  {
   "month": 7,
@@ -140,7 +146,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#BDE7F6",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=7%EC%9B%94%20%C2%B7%20%EC%84%9C%EB%8A%98%ED%95%9C%20%EB%8C%80%ED%99%94%20%28%EC%A0%95%EC%9E%AC%EC%8A%B9%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=7%EC%9B%94%20%C2%B7%20%EC%84%9C%EB%8A%98%ED%95%9C%20%EB%8C%80%ED%99%94%20%28%EC%A0%95%EC%9E%AC%EC%8A%B9%29",
+  "who": "정재승"
  },
  {
   "month": 8,
@@ -159,7 +166,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F7C1D3",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=8%EC%9B%94%20%C2%B7%20%ED%9D%AC%EB%9E%8D%EC%96%B4%20%EC%8B%9C%EA%B0%84%20%28%ED%95%9C%EA%B0%95%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=8%EC%9B%94%20%C2%B7%20%ED%9D%AC%EB%9E%8D%EC%96%B4%20%EC%8B%9C%EA%B0%84%20%28%ED%95%9C%EA%B0%95%29",
+  "who": "한강"
  },
  {
   "month": 9,
@@ -178,7 +186,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F8F26A",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=9%EC%9B%94%20%C2%B7%20%ED%98%B8%EC%9D%98%EC%97%90%20%EB%8C%80%ED%95%98%EC%97%AC%20%28%EB%AC%B8%ED%98%95%EB%B0%B0%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=9%EC%9B%94%20%C2%B7%20%ED%98%B8%EC%9D%98%EC%97%90%20%EB%8C%80%ED%95%98%EC%97%AC%20%28%EB%AC%B8%ED%98%95%EB%B0%B0%29",
+  "who": "문형배"
  },
  {
   "month": 10,
@@ -197,7 +206,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#AEE1BC",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=10%EC%9B%94%20%C2%B7%20%EC%B0%BD%EB%B0%B1%ED%95%9C%20%EC%A7%80%EA%B5%AC%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%8B%9C%20%28%EC%9D%B4%EB%AC%B8%EC%9E%AC%20%EC%99%B8%2021%EB%AA%85%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=10%EC%9B%94%20%C2%B7%20%EC%B0%BD%EB%B0%B1%ED%95%9C%20%EC%A7%80%EA%B5%AC%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%8B%9C%20%28%EC%9D%B4%EB%AC%B8%EC%9E%AC%20%EC%99%B8%2021%EB%AA%85%29",
+  "who": "이문재 외"
  },
  {
   "month": 11,
@@ -216,7 +226,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#F9D29A",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=11%EC%9B%94%20%C2%B7%20%EC%83%9D%EA%B0%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%83%9D%EA%B0%81%20%28%EB%8C%80%EB%8B%88%EC%96%BC%20%EC%B9%B4%EB%84%88%EB%A8%BC%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=11%EC%9B%94%20%C2%B7%20%EC%83%9D%EA%B0%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%83%9D%EA%B0%81%20%28%EB%8C%80%EB%8B%88%EC%96%BC%20%EC%B9%B4%EB%84%88%EB%A8%BC%29",
+  "who": "대니얼 카너먼"
  },
  {
   "month": 12,
@@ -235,7 +246,8 @@ export const CALENDAR_BOOKS = [
    }
   ],
   "color": "#DDD1EC",
-  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=12%EC%9B%94%20%C2%B7%20%EA%B1%B0%EC%A7%93%EB%A7%90%ED%95%98%EB%8A%94%20%EC%B0%A9%ED%95%9C%20%EC%82%AC%EB%9E%8C%EB%93%A4%20%28%EB%8C%84%20%EC%95%A0%EB%A6%AC%EC%96%BC%EB%A6%AC%29"
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSdZygFyns2tuNdOW-bNiFj03Y7k21hOW6Fszuavg-fE9pSJOg/viewform?usp=pp_url&entry.1635781993=12%EC%9B%94%20%C2%B7%20%EA%B1%B0%EC%A7%93%EB%A7%90%ED%95%98%EB%8A%94%20%EC%B0%A9%ED%95%9C%20%EC%82%AC%EB%9E%8C%EB%93%A4%20%28%EB%8C%84%20%EC%95%A0%EB%A6%AC%EC%96%BC%EB%A6%AC%29",
+  "who": "댄 애리얼리"
  }
 ];
 const YEAR = 2027;
@@ -263,8 +275,12 @@ function card(b, now) {
   info.append(badges, el('h4', 'cal-title', b.title), el('p', 'cal-author', b.author), el('p', 'cal-theme', b.theme));
   const quotes = el('div', 'cal-quotes');
   for (const q of b.quotes) { const f = el('figure', 'cal-quote'); f.append(el('blockquote', null, '“' + q.text + '”'), el('figcaption', null, '— ' + q.by)); quotes.append(f); }
+  const actions = el('div', 'cal-actions');
+  const pick = el('button', 'cal-pick', '📌 내 PICK으로'); pick.type = 'button';
+  pick.onclick = () => window.pickAsMyRecommendBook?.(b.title, b.who);
   const a = el('a', 'cal-talk', '💬 한마디 남기기'); a.href = b.form; a.target = '_blank'; a.rel = 'noopener';
-  c.append(coverImg(b), info, quotes, a);
+  actions.append(pick, a);
+  c.append(coverImg(b), info, quotes, actions);
   return c;
 }
 function renderForType(type) {
