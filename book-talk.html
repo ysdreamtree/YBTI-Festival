@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>같은 책, 다른 생각 · 2027 YBTI 나만의 책장 달력</title>
+<style>
+ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FAF8F5;color:#1E293B;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+ main{max-width:340px;margin:24px;padding:28px 22px;background:#fff;border:2.5px solid #1E293B;border-radius:22px;box-shadow:5px 5px 0 #1E293B;text-align:center}
+ h1{font-size:1.25rem;margin:0 0 8px}
+ p{font-size:.92rem;line-height:1.6;margin:8px 0;color:#475569}
+ a.btn{display:inline-block;margin-top:14px;padding:12px 20px;background:#6366F1;color:#fff;border:2px solid #1E293B;border-radius:14px;font-weight:800;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+ <h1>같은 책, 다른 생각 📚</h1>
+ <p id="msg">이달의 책 한마디 페이지로 이동하고 있어요…</p>
+ <a class="btn" id="go" href="#" hidden>한마디 남기러 가기</a>
+</main>
+<script>
+/* 달력 QR(매월 「같은 책, 다른 생각」) → 이 페이지 → 그달 책이 미리 선택된 구글폼
+ * 구글폼을 새로 만들면 아래 두 값만 바꾸면 됩니다.
+ *  - FORM_URL: 폼 응답 주소 (월 선택 없이 열 때)
+ *  - MONTH_URLS: 1월~12월 사전입력 링크 12개 (Apps Script 실행 로그의 MONTH_URLS)
+ */
+const FORM_URL = '';
+const MONTH_URLS = [];
+const CALENDAR_YEAR = 2027;
+
+(function () {
+  // 한국 시간 기준 연·월
+  const parts = new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Seoul', year: 'numeric', month: 'numeric'}).formatToParts(new Date());
+  const year = Number(parts.find(p => p.type === 'year').value);
+  const month = Number(parts.find(p => p.type === 'month').value);
+
+  let target = FORM_URL;
+  if (MONTH_URLS.length === 12) {
+    if (year < CALENDAR_YEAR) target = MONTH_URLS[0];          // 달력 배포 직후(2026년 12월) → 1월 책
+    else if (year === CALENDAR_YEAR) target = MONTH_URLS[month - 1];
+    // 2028년 이후에는 미리 선택하지 않고 폼 그대로 엽니다.
+  }
+
+  const go = document.getElementById('go');
+  if (!target) {
+    document.getElementById('msg').textContent = '한마디 페이지를 준비하고 있어요. 조금만 기다려 주세요!';
+    return;
+  }
+  go.href = target;
+  go.hidden = false;
+  location.replace(target);
+})();
+</script>
+</body>
+</html>
